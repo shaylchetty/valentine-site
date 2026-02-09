@@ -79,10 +79,7 @@ export default function App() {
     <div className="page">
       <div className="valentine-stack">
         <div className="photo-frame">
-          <img
-            src="/valentine.jpg"
-            alt="Us together"
-          />
+        <img src={`${import.meta.env.BASE_URL}valentine.jpg`} alt="Us together" />
         </div>
         <div className="card">
         {!saidYes ? (
